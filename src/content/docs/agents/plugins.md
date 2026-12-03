@@ -60,10 +60,11 @@ direct Raph MCP entry and the plugin's MCP server at the same time.
 ## Herdr
 
 The Raph repository includes a Herdr mod under `herdr/raph`. Its `□ Raph`
-button opens a read-only panel for project or global memories and handoffs, and synchronized
-repositories on the active space's machine. Follow the mod README to add it to
-a copy of your current layout. Editing, sharing, and other Raph operations are
-not yet available in the panel; use MCP or the CLI for those workflows.
+button opens a panel for the active space's machine. Search, create, edit, and
+deprecate project, shared, or global memories; manage project or global
+handoffs; send a saved item to an idle agent in the same space; and inspect or
+manage synchronized repositories. The mod README explains installation,
+confirmation for destructive actions, and the operations it does not expose.
 
 ## Other agents
 
