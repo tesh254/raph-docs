@@ -1,0 +1,21 @@
+src/content/docs/agents/plugins.md
+  s_18f902ca262096::t_5f16b5c917ad62 41,43-46,48-52
+  s_18f902ca262096::t_b9a65d30886d91 63
+  s_18f902ca262096::t_43234b60d216bd 3,6-7,11,13,18-21,25-35,39-40,54-62,64-68,70-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "d9dcb7e0d14d27a882adfb28965c97fd88e5b3bc",
+  "prompts": {},
+  "sessions": {
+    "s_18f902ca262096": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23d56-6034-7393-be1b-e6709491f8a8",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "tesh254 <ewachira254@gmail.com>"
+    }
+  }
+}
