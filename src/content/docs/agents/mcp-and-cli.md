@@ -18,6 +18,8 @@ For stateless Streamable HTTP, run `raph start --http-port 4546` and connect
 to `http://127.0.0.1:4546/mcp`. The endpoint binds only to IPv4 loopback and
 rejects browser Origin headers and untrusted Host headers. It has no
 authentication; local processes can call its tools. Stop it with Ctrl-C.
+HTTP request bodies, including the JSON-RPC envelope, are limited to 1 MiB.
+Use stdio for larger requests.
 Stateless requests do not make the Raph database temporary. Automatic agent
 setup continues to configure stdio.
 
