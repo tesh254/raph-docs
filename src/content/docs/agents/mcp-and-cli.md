@@ -14,6 +14,18 @@ Start the server (stdio):
 raph start
 ```
 
+For stateless Streamable HTTP, run `raph start --http-port 4546` and connect
+to `http://127.0.0.1:4546/mcp`. The endpoint binds only to IPv4 loopback and
+rejects browser Origin headers and untrusted Host headers. It has no
+authentication; local processes can call its tools. Stop it with Ctrl-C.
+Stateless requests do not make the Raph database temporary. Automatic agent
+setup continues to configure stdio.
+
+The Lebro MCP server emits JSON text with structured results, and reports
+generic tool errors instead of the previous detailed handler errors. Update
+clients that depend on the old formatting or error text. Building the CLI from
+source requires Go 1.26 or later.
+
 Install project config for supported agents automatically:
 
 ```bash
@@ -26,12 +38,14 @@ This writes the correct config for OpenCode (`opencode.json`), Claude Code
 
 ### Tools
 
+- `learn_raph` — server workflow and tool orientation
 - `search` — graph search with CLI-friendly modes (auto/literal/Go regexp/vector, type & scope filters)
+- `hybrid_semantic_search`, `multi_query_search`
 - `search_codebase`, `index_codebase`
 - `store_memory`, `update_memory`, `deprecate_memory`, `get_memory_history`
 - `search_project_knowledge`, `search_shared_knowledge`, `search_global_preferences`
 - `store_rule`, `list_rules`
-- `add_document`, `list_documents`, `read_document`, `link_nodes`
+- `add_document`, `list_documents`, `read_document`, `update_document`, `delete_document`, `link_nodes`
 - `crawl_url`, `crawl_website`
 - `graph_neighbors`, `graph_neighbors_cross_corpus`, `best_vector_match`
 
