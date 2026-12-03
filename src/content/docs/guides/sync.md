@@ -25,5 +25,10 @@ raph sync --stop         # stop the background worker
 raph sync --remove --path .   # stop syncing a repo (and drop its graph data)
 ```
 
+For machine-readable status, use `raph --format json sync --status`. The result
+contains `running`, `pid`, and `repositories` entries with paths and embedding
+settings. Use `raph sync --remove --keep-data --path .` to stop syncing a
+repository while keeping its indexed data.
+
 The worker starts automatically on `raph init` and when the MCP server starts,
 so in normal use you never manage it directly.
