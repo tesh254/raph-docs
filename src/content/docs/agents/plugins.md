@@ -59,8 +59,13 @@ direct Raph MCP entry and the plugin's MCP server at the same time.
 
 ## Herdr
 
-The Raph repository includes a Herdr mod under `herdr/raph`. Its `□ Raph`
-button opens a panel for the active space's machine. Search, create, edit, and
+Run `raph herdr setup --dry-run` to preview and `raph herdr setup` to install or
+update the bundled Herdr mod in your current layout. The command preserves other
+mods and layout nodes and refuses to overwrite modified Raph files. A built-in
+Herdr layout is cloned first, so Herdr must be running for that case. Set
+`HERDR_APP_HOME` to use a different Herdr home.
+
+The `□ Raph` button opens a panel for the active space's machine. Search, create, edit, and
 deprecate project, shared, or global memories; manage project or global
 handoffs; send a saved item to an idle agent in the same space; and inspect or
 manage synchronized repositories. The mod README explains installation,

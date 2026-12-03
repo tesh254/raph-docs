@@ -80,5 +80,6 @@ are upgraded to compiler-grade accuracy when their resolver is installed. The
 | `raph studio` | Launch the local graph explorer UI. |
 | `raph crawl <url> [--single]` | Crawl documentation into the graph. |
 | `raph agents mcp setup --path .` | Install auto-detected project MCP config for supported agents. |
+| `raph herdr setup [--dry-run]` | Install or update the Raph panel in the current Herdr layout, or preview the changes. |
 | `raph config init` | Create `~/.raph` config files. |
 | `raph clear --yes` | Wipe all graph data. |
