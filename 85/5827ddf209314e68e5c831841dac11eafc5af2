@@ -1,0 +1,20 @@
+src/content/docs/agents/mcp-and-cli.md
+  s_99c96bb55ef7e4::t_f6a58f0f72cb75 17-28
+  s_99c96bb55ef7e4::t_14c68c75ef0446 41,43,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "855827ddf209314e68e5c831841dac11eafc5af2",
+  "prompts": {},
+  "sessions": {
+    "s_99c96bb55ef7e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23d14-bc88-75b0-90f5-e19aa8c8dcb2",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "tesh254 <ewachira254@gmail.com>"
+    }
+  }
+}
