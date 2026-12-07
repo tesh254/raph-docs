@@ -45,6 +45,7 @@ export default defineConfig({
 					label: 'Reference',
 					items: [
 						{ label: 'CLI commands', slug: 'reference/cli' },
+						{ label: 'Release policy', slug: 'reference/releases' },
 						{ label: 'Symbol & node types', slug: 'reference/node-types' },
 					],
 				},
