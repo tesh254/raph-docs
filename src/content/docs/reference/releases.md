@@ -47,7 +47,7 @@ git push origin v0.1.0
 | Situation | Action |
 | --- | --- |
 | Tag created, release failed | Re-run the release workflow for that tag: `gh workflow run release.yml -f tag=vX.Y.Z` |
-| Merged pull request missed its label | Add exactly one release label and re-run the tag workflow |
+| Merged pull request missed its label | Run the tag workflow manually with the intended bump: `gh workflow run version-tag.yml -f bump=patch` |
 | Merge already included in a newer release | Nothing to do; the workflow skips it as already released |
 | Broken or partial release | Immutable releases cannot be modified. Delete the release and tag only if the release is not immutable, then re-run; otherwise ship a patch release |
 
